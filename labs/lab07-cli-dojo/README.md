@@ -44,4 +44,4 @@ Guest: Windows 11 (`lab02-windows`) · Shell: Command Prompt (`cmd.exe`), Admini
 - 18/20: the Administrator window opened in PowerShell (`PS C:\...>`); typed `cmd` to switch to the Command Prompt before running anything.
 
 ## AI use
-Used CLaude as an assistangt to find the flaws in commands (what did not work the first time) and how to fix it.
+Used CLaude as an assistant to find the flaws in commands (what did not work the first time) and how to fix it, also to have explanation to the commands that I don't remember or knew.
