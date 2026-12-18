@@ -1,0 +1,9 @@
+PING 192.168.165.2 (192.168.165.2) 56(84) bytes of data.
+64 bytes from 192.168.165.2: icmp_seq=1 ttl=128 time=0.404 ms
+64 bytes from 192.168.165.2: icmp_seq=2 ttl=128 time=0.717 ms
+64 bytes from 192.168.165.2: icmp_seq=3 ttl=128 time=0.330 ms
+64 bytes from 192.168.165.2: icmp_seq=4 ttl=128 time=0.592 ms
+
+--- 192.168.165.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3112ms
+rtt min/avg/max/mdev = 0.330/0.510/0.717/0.152 ms

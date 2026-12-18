@@ -1,0 +1,45 @@
+Comparing files EVIDENCE\win-00-baseline-ipconfig.txt and EVIDENCE\WIN-02-IPCONFIG.TXT
+***** EVIDENCE\win-00-baseline-ipconfig.txt
+
+   Connection-specific DNS Suffix  . : localdomain
+   Description . . . . . . . . . . . : Intel(R) 82574L Gigabit Network Connection
+***** EVIDENCE\WIN-02-IPCONFIG.TXT
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) 82574L Gigabit Network Connection
+*****
+
+***** EVIDENCE\win-00-baseline-ipconfig.txt
+   Physical Address. . . . . . . . . : 00-0C-29-21-3B-8C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+***** EVIDENCE\WIN-02-IPCONFIG.TXT
+   Physical Address. . . . . . . . . : 00-0C-29-21-3B-8C
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+*****
+
+***** EVIDENCE\win-00-baseline-ipconfig.txt
+   Link-local IPv6 Address . . . . . : fe80::ce5:bded:4466:a587%6(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.252.132(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 1:05:28 PM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 1:35:31 PM
+   Default Gateway . . . . . . . . . : 192.168.252.2
+   DHCP Server . . . . . . . . . . . : 192.168.252.254
+   DHCPv6 IAID . . . . . . . . . . . : 83889193
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-78-B4-8A-00-0C-29-21-3B-8C
+   DNS Servers . . . . . . . . . . . : 192.168.252.2
+   Primary WINS Server . . . . . . . : 192.168.252.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+***** EVIDENCE\WIN-02-IPCONFIG.TXT
+   Link-local IPv6 Address . . . . . : fe80::ce5:bded:4466:a587%6(Preferred) 
+   Autoconfiguration IPv4 Address. . : 169.254.152.127(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 
+   DNS Servers . . . . . . . . . . . : fec0:0:0:ffff::1%1
+                                       fec0:0:0:ffff::2%1
+                                       fec0:0:0:ffff::3%1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+*****
+

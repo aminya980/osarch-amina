@@ -1,0 +1,18 @@
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=128 time=182 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=128 time=98.8 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=128 time=125 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=128 time=146 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 98.846/137.823/182.075/30.487 ms
+PING google.com (142.251.142.238) 56(84) bytes of data.
+64 bytes from lcarnb-ah-in-f14.1e100.net (142.251.142.238): icmp_seq=1 ttl=128 time=177 ms
+64 bytes from lcarnb-ah-in-f14.1e100.net (142.251.142.238): icmp_seq=2 ttl=128 time=198 ms
+64 bytes from lcarnb-ah-in-f14.1e100.net (142.251.142.238): icmp_seq=3 ttl=128 time=221 ms
+64 bytes from lcarnb-ah-in-f14.1e100.net (142.251.142.238): icmp_seq=4 ttl=128 time=139 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3007ms
+rtt min/avg/max/mdev = 139.385/183.930/221.067/29.995 ms

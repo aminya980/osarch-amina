@@ -1,0 +1,18 @@
+PING google.com (173.194.220.113) 56(84) bytes of data.
+64 bytes from lk-in-f113.1e100.net (173.194.220.113): icmp_seq=1 ttl=128 time=105 ms
+64 bytes from lk-in-f113.1e100.net (173.194.220.113): icmp_seq=2 ttl=128 time=267 ms
+64 bytes from lk-in-f113.1e100.net (173.194.220.113): icmp_seq=3 ttl=128 time=192 ms
+64 bytes from lk-in-f113.1e100.net (173.194.220.113): icmp_seq=4 ttl=128 time=107 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 104.951/167.788/267.126/67.151 ms
+PING github.com (140.82.121.4) 56(84) bytes of data.
+64 bytes from lb-140-82-121-4-fra.github.com (140.82.121.4): icmp_seq=1 ttl=128 time=222 ms
+64 bytes from lb-140-82-121-4-fra.github.com (140.82.121.4): icmp_seq=2 ttl=128 time=201 ms
+64 bytes from lb-140-82-121-4-fra.github.com (140.82.121.4): icmp_seq=3 ttl=128 time=120 ms
+64 bytes from lb-140-82-121-4-fra.github.com (140.82.121.4): icmp_seq=4 ttl=128 time=142 ms
+
+--- github.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 120.371/171.552/222.190/41.565 ms

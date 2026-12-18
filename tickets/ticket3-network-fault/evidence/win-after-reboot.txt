@@ -1,0 +1,75 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-MQJROCR
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet0:
+
+   Connection-specific DNS Suffix  . : localdomain
+   Description . . . . . . . . . . . : Intel(R) 82574L Gigabit Network Connection
+   Physical Address. . . . . . . . . : 00-0C-29-21-3B-8C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::ce5:bded:4466:a587%6(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.252.132(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 1:59:18 PM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 2:29:17 PM
+   Default Gateway . . . . . . . . . : 192.168.252.2
+   DHCP Server . . . . . . . . . . . : 192.168.252.254
+   DNS Servers . . . . . . . . . . . : 192.168.252.2
+   Primary WINS Server . . . . . . . : 192.168.252.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Pinging 192.168.252.2 with 32 bytes of data:
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+
+Ping statistics for 192.168.252.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=83ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=126ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=131ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=102ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 83ms, Maximum = 131ms, Average = 110ms
+Non-authoritative answer:
+Server:  UnKnown
+Address:  192.168.252.2
+
+Name:    google.com
+Addresses:  2a00:1450:4010:c09::64
+	  2a00:1450:4010:c09::65
+	  2a00:1450:4010:c09::71
+	  2a00:1450:4010:c09::8b
+	  173.194.220.100
+	  173.194.220.101
+	  173.194.220.102
+	  173.194.220.113
+	  173.194.220.138
+	  173.194.220.139
+
+
+Pinging google.com [173.194.220.100] with 32 bytes of data:
+Reply from 173.194.220.100: bytes=32 time=117ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=120ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=109ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=150ms TTL=128
+
+Ping statistics for 173.194.220.100:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 109ms, Maximum = 150ms, Average = 124ms

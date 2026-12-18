@@ -1,0 +1,49 @@
+
+Pinging 192.168.252.2 with 32 bytes of data:
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+Reply from 192.168.252.2: bytes=32 time<1ms TTL=128
+
+Ping statistics for 192.168.252.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=84ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=143ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=95ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=93ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 84ms, Maximum = 143ms, Average = 103ms
+Non-authoritative answer:
+Server:  UnKnown
+Address:  192.168.252.2
+
+Name:    google.com
+Addresses:  2a00:1450:4010:c09::64
+	  2a00:1450:4010:c09::66
+	  2a00:1450:4010:c09::8a
+	  2a00:1450:4010:c09::8b
+	  173.194.220.138
+	  173.194.220.139
+	  173.194.220.100
+	  173.194.220.101
+	  173.194.220.102
+	  173.194.220.113
+
+
+Pinging google.com [173.194.220.100] with 32 bytes of data:
+Reply from 173.194.220.100: bytes=32 time=114ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=95ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=159ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=101ms TTL=128
+
+Ping statistics for 173.194.220.100:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 95ms, Maximum = 159ms, Average = 117ms

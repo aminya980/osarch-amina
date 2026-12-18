@@ -1,0 +1,5 @@
+
+Windows IP Configuration
+
+The operation failed as no adapter is in the state permissible for
+this operation.

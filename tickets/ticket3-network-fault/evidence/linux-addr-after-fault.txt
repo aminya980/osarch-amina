@@ -1,0 +1,8 @@
+2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 00:0c:29:09:05:85 brd ff:ff:ff:ff:ff:ff
+    altname enp2s1
+    altname enx000c29090585
+    inet 192.168.165.129/24 metric 100 brd 192.168.165.255 scope global dynamic ens33
+       valid_lft 1387sec preferred_lft 1387sec
+    inet6 fe80::20c:29ff:fe09:585/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
